@@ -1,2 +1,2 @@
 # el-deber-
-m debe hora y media 
+m demore hora y media para hacer esto:(
